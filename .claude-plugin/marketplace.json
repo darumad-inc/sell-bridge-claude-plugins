@@ -11,7 +11,7 @@
       "name": "sell-bridge",
       "source": "./plugins/sell-bridge",
       "description": "Amazon の ASIN を伝えるだけで、SellBridge につないだ Shopee の各国ストアに出品を非公開（UNLIST）で作ります。画像・コンプライアンス・カテゴリ・価格のチェックつき。",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "ecommerce"
     }
   ]

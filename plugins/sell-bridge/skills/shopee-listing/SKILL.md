@@ -364,10 +364,11 @@ submit がエラーを返したとき:
 | 種類 | 上限 |
 | --- | --- |
 | 全ツール | 毎分60回 |
-| 書き込み（`upload_image_url`、`apply_frame_to_image`、`compose_variation_thumbnail`、submit など） | 毎分20回 |
+| 書き込み（submit、作成、編集、削除など） | 毎分20回 |
 | `prefill_from_asin` | 毎分10回 |
 
-- 6ストアで ASIN 1つあたり約40回の書き込みになる。**ASIN 1つに少なくとも数分かかる**と、始める前に出品者に伝える。
+- 画像のアップロード・合成（`upload_image_url`、`apply_frame_to_image`、`compose_variation_thumbnail`）は書き込みの毎分20回には数えず、全ツールの毎分60回だけに数える。
+- 6ストアで ASIN 1つあたり、画像だけで約40回の呼び出しになる。**ASIN 1つに少なくとも数分かかる**と、始める前に出品者に伝える。
 - `Rate limit exceeded (<window> limit). Retry after Ns.` は、**そのツールが実行されなかった**という意味。
   N 秒待ってから、**同じ呼び出しを1回だけ**送り直す。submit も同じ。同じ入力での送り直しが許されるのはこの場合だけ。
 - `Rate limit service is unavailable` は送り直さない。止めて、時間を置いてやり直すよう出品者に伝える。
