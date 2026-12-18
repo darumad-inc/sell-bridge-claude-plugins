@@ -8,7 +8,7 @@ description: SellBridge につないだ Shopee のストアに、Amazon の ASIN
 ## 対象
 
 出品する ASIN（英大文字・数字10桁）またはリサーチ候補ID（数字）は、出品者のメッセージに書かれている
-（`/sell-bridge:shopee-listing B0XXXXXXXX` のように呼ばれたときは、その後ろ: $ARGUMENTS）。
+（`/sell-bridge:shopee-listing B0XXXXXXXX` のように呼ばれたときは、その後ろに書かれている）。
 複数書かれていても、処理するのは最初の1つだけ。残りは新しい会話で頼むよう伝える。
 どちらも書かれていなければ、出品したい ASIN か候補IDを出品者に聞く。
 
