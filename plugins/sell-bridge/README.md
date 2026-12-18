@@ -11,11 +11,7 @@ claude.ai のチャット（ブラウザ・デスクトップアプリ）、Cowo
 ## 使い方
 
 1. プラグインを追加したら、プラグインの **Connectors** タブ（または claude.ai の設定 → コネクタ）で SellBridge に接続し、SellBridge のアカウントでログインします。
-2. 新しいチャットで、入力欄に `/` を打って `sell-bridge:shopee-listing` を選び、ASIN を添えて送ります。
-
-   ```
-   /sell-bridge:shopee-listing B0XXXXXXXX
-   ```
+2. 新しいチャットで、入力欄に `/` を打って `sell-bridge:shopee-listing` を選び、ASIN を添えて送ります（例: `/sell-bridge:shopee-listing B0XXXXXXXX`）。
 
    「ASIN B0XXXXXXXX を Shopee に出品して」と書くだけでも、このスキルが使われます。
 3. Claude が商品名・仕入れ値・重さ・梱包サイズ・在庫・出品先を1つの表にして確かめます。実際に量った梱包後の重さを伝えてください。仕入れ値を伝えなければ、amazon.co.jp の現在の価格（カート価格など）を使い、どの価格を使ったかを伝えます。
