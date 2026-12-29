@@ -46,7 +46,7 @@ SellBridge lists Amazon Japan products on Shopee. With this plugin, a SellBridge
 
 **Contents:** the SellBridge connector (`https://mcp.sell-bridge.com/mcp`, OAuth sign-in with the seller's SellBridge account) and the `shopee-listing` skill.
 
-**Use it:** connect SellBridge from the plugin's Connectors tab, then type `/sell-bridge:shopee-listing B0XXXXXXXX` in a new chat, or ask "List ASIN B0XXXXXXXX on Shopee". Claude confirms the purchase price, measured package weight, size, stock, and target stores in one table, checks the images, compliance, category, attributes, and logistics for each store, writes the title and description in each store's language, runs SellBridge's server-side pre-check (which also computes the price), and creates the listings one store at a time. It ends with a report of item IDs, prices, skipped stores and reasons, items to add to a discount, and stock-monitor status.
+**Use it:** connect SellBridge from the plugin's Connectors tab, then type `/sell-bridge:shopee-listing B0XXXXXXXX` in a new chat, or ask "List ASIN B0XXXXXXXX on Shopee". Claude confirms the purchase price, package weight, size, stock, and target stores in one table, checks the images, compliance, category, attributes, and logistics for each store, writes the title and description in each store's language, runs SellBridge's server-side pre-check (which also computes the price), and creates the listings one store at a time. It ends with a report of item IDs, prices, skipped stores and reasons, items to add to a discount, and stock-monitor status.
 
 **Requirements:** a paid SellBridge plan (Basic or above) and Shopee stores connected to SellBridge. One ASIN per conversation; each ASIN takes a few minutes.
 
